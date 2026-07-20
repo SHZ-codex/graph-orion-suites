@@ -1,6 +1,7 @@
 # Graph Orion Suites
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Validate data](https://github.com/SHZ-codex/graph-orion-suites/actions/workflows/validate-data.yml/badge.svg)](https://github.com/SHZ-codex/graph-orion-suites/actions/workflows/validate-data.yml)
 ![Snapshot](https://img.shields.io/badge/data%20snapshot-2026--07--20-blue)
 
 A Base44 dashboard app aggregating live public science feeds — currently

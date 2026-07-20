@@ -17,6 +17,18 @@ itself is built and hosted on Base44.
   schedule), add it to `docs/ARCHITECTURE.md` under "What we know for certain"
   and remove it from "What we can't verify."
 
+## Validating the data snapshot
+
+Before opening a PR that touches `data/science_feed_export.json`, run:
+
+```
+python3 scripts/validate_data.py
+```
+
+It checks every record has the required fields, a valid absolute URL, no
+duplicate URLs, and a recognized `domain`/`source`. CI runs this automatically
+on every push and PR (see the badge in the README).
+
 ## Reporting issues
 
 Use GitHub Issues on this repo for anything data-quality related (e.g. a
